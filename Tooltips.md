@@ -9,6 +9,7 @@
 data-placement: 'top' | 'right' | 'bottom' | 'left'
 
 实例化tooltips方法：
+
     $(() => {
       $('[data-toggle="tooltip"]').tooltip();
     });
