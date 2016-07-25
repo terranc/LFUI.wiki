@@ -3,5 +3,5 @@
 - title: 'string' (可选)
 
 slot：
-- icon: 示例代码 `<i class="material-icons md-48" slot="icon">face</i>` (可选)
-- 默认：文本或html内容
+- icon: 图标（可选）。
+- 默认：详细的提醒文本或html代码
