@@ -1,9 +1,13 @@
 使用第三方插件：[SweetAlert](http://t4t5.github.io/sweetalert/)
 
-引入所需的sweetalert.css和sweetalert.js
+在对应dom节点上使用@click触发事件
 
 ### Alert
-代码示例：`swal("Good job!", "You clicked the button!", "success")`
+示例: `<btn @click="alert('Good job!', 'you clicked the button!', 'success')">alert</btn>`
+
+- arguments[0]: 主提示内容
+- arguments[1]: 详细提示内容
+- arguments[2]: 提示类型（success|error）
 
 ### Confirm
 代码示例： 
