@@ -1,5 +1,7 @@
 使用第三方插件：[SweetAlert](http://t4t5.github.io/sweetalert/)
 
+引入所需的sweetalert.css和sweetalert.js
+
 ### Alert
 代码示例：`swal("Good job!", "You clicked the button!", "success")`
 
