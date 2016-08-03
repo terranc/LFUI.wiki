@@ -1,4 +1,4 @@
-使用插件[bootstrap-datetime-picker](https://github.com/smalot/bootstrap-datetimepicker)
+使用插件[bootstrap-datetime-picker](http://www.malot.fr/bootstrap-datetimepicker/)
 
 属性：
 - name: 'string'
