@@ -1,5 +1,8 @@
 使用第三方插件：[vue-spinner](https://github.com/greyby/vue-spinner)
 
+属性：
+- type: pulse | grid | clip | rise | ...
+
 示例：
 
     <pulse-loader :loading="loading" :color="color" :size="size"></pulse-loader>
