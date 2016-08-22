@@ -1,5 +1,3 @@
-使用第三方插件：[SweetAlert](http://t4t5.github.io/sweetalert/)
-
 在对应dom节点上使用@click触发事件
 
 ### Dialog
